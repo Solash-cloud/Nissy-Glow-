@@ -1,0 +1,561 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root,
+:root[data-season="clasico"] {
+  --ng-accent: #B85A74;
+  --ng-accent-hover: #A24A63;
+  --ng-accent-ink: #7D3A4F;
+  --ng-pastel-btn: #F7CEDB;
+  --ng-pastel-btn-top: #FBE1E9;
+  --ng-pastel-btn-bottom: #F3BCD0;
+  --ng-pastel-btn-hover: #EEACC4;
+  --ng-pastel-btn-border: #E0B2C1;
+  --ng-pastel-btn-ink: #382029;
+  --ng-secondary: #3A272E;
+  --ng-gold: #C59B5F;
+  --ng-gold-border: #D4AF7A;
+  --ng-bg: #FFFDFD;
+  --ng-tint: #FDF6F8;
+  --ng-tint-soft: #FBEAF0;
+  --ng-border: #EFE3E6;
+  --ng-border-strong: #E4D0D7;
+  --ng-ink: #2D2226;
+  --ng-muted: #57464C;
+  --ng-footer-bg: #FDF9FA;
+  --ng-splash-glow: rgba(247, 206, 219, 0.45);
+}
+
+:root[data-season="navidad"] {
+  --ng-accent: #B85A74;
+  --ng-accent-hover: #A24A63;
+  --ng-accent-ink: #7D3A4F;
+  --ng-pastel-btn: #F7CEDB;
+  --ng-pastel-btn-top: #FBE1E9;
+  --ng-pastel-btn-bottom: #F3BCD0;
+  --ng-pastel-btn-hover: #EEACC4;
+  --ng-pastel-btn-border: #E0B2C1;
+  --ng-pastel-btn-ink: #382029;
+  --ng-secondary: #3A272E;
+  --ng-gold: #C59B5F;
+  --ng-gold-border: #D9BA84;
+  --ng-bg: #FFFDFD;
+  --ng-tint: #FDF6F8;
+  --ng-tint-soft: #FBEAF0;
+  --ng-border: #EFE3E6;
+  --ng-border-strong: #E4D0D7;
+  --ng-ink: #2D2226;
+  --ng-muted: #57464C;
+  --ng-footer-bg: #FDF9FA;
+  --ng-splash-glow: rgba(247, 206, 219, 0.42);
+}
+
+:root[data-season="san_valentin"] {
+  --ng-accent: #B03052;
+  --ng-accent-hover: #8F223F;
+  --ng-accent-ink: #82223C;
+  --ng-secondary: #4A1C2A;
+  --ng-gold: #C99368;
+  --ng-gold-border: #DFB594;
+  --ng-bg: #FFFDFE;
+  --ng-tint: #FFF3F6;
+  --ng-tint-soft: #FDE7ED;
+  --ng-border: #F0D6DE;
+  --ng-border-strong: #E3BAC7;
+  --ng-ink: #2B1D22;
+  --ng-muted: #5E4850;
+  --ng-footer-bg: #FDF5F8;
+  --ng-splash-glow: rgba(229, 152, 178, 0.35);
+}
+
+:root[data-season="primavera"] {
+  --ng-accent: #C25970;
+  --ng-accent-hover: #A4445A;
+  --ng-accent-ink: #7D3344;
+  --ng-secondary: #3E6E58;
+  --ng-gold: #C59B5F;
+  --ng-gold-border: #D4AF7A;
+  --ng-bg: #FFFDFD;
+  --ng-tint: #FBF4F6;
+  --ng-tint-soft: #F4EAEF;
+  --ng-border: #EADAE0;
+  --ng-border-strong: #DCC5CE;
+  --ng-ink: #282325;
+  --ng-muted: #574B4F;
+  --ng-footer-bg: #F8F4F5;
+  --ng-splash-glow: rgba(194, 89, 112, 0.22);
+}
+
+:root[data-season="madres"] {
+  --ng-accent: #9C456A;
+  --ng-accent-hover: #7E3454;
+  --ng-accent-ink: #712D4A;
+  --ng-secondary: #3A2530;
+  --ng-gold: #C59B5F;
+  --ng-gold-border: #D9B684;
+  --ng-bg: #FFFDFE;
+  --ng-tint: #FCF5F9;
+  --ng-tint-soft: #F7EAF2;
+  --ng-border: #ECDAE5;
+  --ng-border-strong: #DEC4D4;
+  --ng-ink: #2B2026;
+  --ng-muted: #5D4A54;
+  --ng-footer-bg: #FAF3F7;
+  --ng-splash-glow: rgba(197, 155, 95, 0.26);
+}
+
+:root[data-season="verano"] {
+  --ng-accent: #C45D44;
+  --ng-accent-hover: #A44A34;
+  --ng-accent-ink: #893B28;
+  --ng-secondary: #2F4F4F;
+  --ng-gold: #D49B43;
+  --ng-gold-border: #E0B269;
+  --ng-bg: #FFFDF9;
+  --ng-tint: #FDF7EE;
+  --ng-tint-soft: #FAECE2;
+  --ng-border: #EFE0D2;
+  --ng-border-strong: #E2CBB7;
+  --ng-ink: #2B231E;
+  --ng-muted: #5E5046;
+  --ng-footer-bg: #FAF3EA;
+  --ng-splash-glow: rgba(212, 155, 67, 0.26);
+}
+
+:root[data-season="otono"] {
+  --ng-accent: #9A4C46;
+  --ng-accent-hover: #7D3B36;
+  --ng-accent-ink: #6D322E;
+  --ng-secondary: #432F2B;
+  --ng-gold: #B87A3D;
+  --ng-gold-border: #CF9860;
+  --ng-bg: #FFFDFB;
+  --ng-tint: #FBF6F0;
+  --ng-tint-soft: #F5EAE0;
+  --ng-border: #E8D9CB;
+  --ng-border-strong: #D9C3B0;
+  --ng-ink: #2A201D;
+  --ng-muted: #5B4B46;
+  --ng-footer-bg: #F7F0E9;
+  --ng-splash-glow: rgba(184, 122, 61, 0.24);
+}
+
+:root[data-season="padre"] {
+  --ng-accent: #24466E;
+  --ng-accent-hover: #1A3554;
+  --ng-accent-ink: #193454;
+  --ng-secondary: #1B2738;
+  --ng-gold: #C59B5F;
+  --ng-gold-border: #D4B483;
+  --ng-bg: #FCFDFE;
+  --ng-tint: #F2F6FB;
+  --ng-tint-soft: #E6EEF8;
+  --ng-border: #D9E2EE;
+  --ng-border-strong: #BFCDE0;
+  --ng-ink: #1D2530;
+  --ng-muted: #4A5668;
+  --ng-footer-bg: #EEF3FA;
+  --ng-splash-glow: rgba(36, 70, 110, 0.16);
+}
+
+:root[data-season="aniversario"] {
+  --ng-accent: #B83B67;
+  --ng-accent-hover: #962B51;
+  --ng-accent-ink: #7F2243;
+  --ng-secondary: #4A1C34;
+  --ng-gold: #D4A446;
+  --ng-gold-border: #E2BE74;
+  --ng-bg: #FFFDFB;
+  --ng-tint: #FFF3F7;
+  --ng-tint-soft: #FCE5EE;
+  --ng-border: #F2D7E2;
+  --ng-border-strong: #E4B9CA;
+  --ng-ink: #2C1923;
+  --ng-muted: #614251;
+  --ng-footer-bg: #FDF2F6;
+  --ng-splash-glow: rgba(212, 164, 70, 0.28);
+}
+
+:root[data-season="novia"] {
+  --ng-accent: #C74375;
+  --ng-accent-hover: #A5315D;
+  --ng-accent-ink: #89254B;
+  --ng-secondary: #542136;
+  --ng-gold: #D8A985;
+  --ng-gold-border: #E6C3A8;
+  --ng-bg: #FFFDFE;
+  --ng-tint: #FFF4F8;
+  --ng-tint-soft: #FDE7F0;
+  --ng-border: #F3D8E4;
+  --ng-border-strong: #E7BACD;
+  --ng-ink: #2E1B24;
+  --ng-muted: #634654;
+  --ng-footer-bg: #FDF2F7;
+  --ng-splash-glow: rgba(243, 180, 202, 0.34);
+}
+
+:root[data-season="nino"] {
+  --ng-accent: #D84D6B;
+  --ng-accent-hover: #B93A56;
+  --ng-accent-ink: #992C45;
+  --ng-secondary: #2B6CB0;
+  --ng-gold: #E9A825;
+  --ng-gold-border: #E9BE5B;
+  --ng-bg: #FFFDF9;
+  --ng-tint: #F2F8FD;
+  --ng-tint-soft: #FFF4E2;
+  --ng-border: #DFEAF4;
+  --ng-border-strong: #C5D9EC;
+  --ng-ink: #222B38;
+  --ng-muted: #4C5B6E;
+  --ng-footer-bg: #EEF6FC;
+  --ng-splash-glow: rgba(43, 108, 176, 0.16);
+}
+
+:root[data-season="maestro"] {
+  --ng-accent: #8F3442;
+  --ng-accent-hover: #732632;
+  --ng-accent-ink: #66212C;
+  --ng-secondary: #235948;
+  --ng-gold: #C99A49;
+  --ng-gold-border: #DBB675;
+  --ng-bg: #FFFDF9;
+  --ng-tint: #F4F8F5;
+  --ng-tint-soft: #FBF1EA;
+  --ng-border: #DCE6DF;
+  --ng-border-strong: #C3D3C8;
+  --ng-ink: #212A26;
+  --ng-muted: #4B5B53;
+  --ng-footer-bg: #EFF5F1;
+  --ng-splash-glow: rgba(35, 89, 72, 0.16);
+}
+
+:root[data-season="novio"] {
+  --ng-accent: #235789;
+  --ng-accent-hover: #1A436B;
+  --ng-accent-ink: #16395C;
+  --ng-secondary: #1B365D;
+  --ng-gold: #C8A86B;
+  --ng-gold-border: #D9C08F;
+  --ng-bg: #FAFDFE;
+  --ng-tint: #EFF6FC;
+  --ng-tint-soft: #E2EEF9;
+  --ng-border: #D5E4F2;
+  --ng-border-strong: #B8D0E6;
+  --ng-ink: #1B2838;
+  --ng-muted: #465B72;
+  --ng-footer-bg: #EAF3FB;
+  --ng-splash-glow: rgba(116, 168, 216, 0.28);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--ng-bg);
+    color: var(--ng-ink);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature Nissy Glow blush pastel rose buttons harmonized with champagne gold */
+:is(button, a, label, [role="button"]):is(.bg-\[\#B85A74\], .bg-\[var\(--ng-accent\)\]):not(:disabled):not(.h-2) {
+  background-color: var(--ng-pastel-btn);
+  background-image: linear-gradient(180deg, var(--ng-pastel-btn-top) 0%, var(--ng-pastel-btn-bottom) 100%);
+  color: var(--ng-pastel-btn-ink);
+  border: 1px solid var(--ng-pastel-btn-border);
+  box-shadow: 0 1px 2px rgba(56, 32, 41, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+:is(button, a, label, [role="button"]):is(.bg-\[\#B85A74\], .bg-\[var\(--ng-accent\)\]):not(:disabled):not(.h-2):hover {
+  background-color: var(--ng-pastel-btn-hover);
+  background-image: none;
+  color: var(--ng-pastel-btn-ink);
+  border-color: var(--ng-accent);
+}
+
+:is(button, a, label, [role="button"]):is(.bg-\[\#B85A74\], .bg-\[var\(--ng-accent\)\]):focus-visible {
+  outline: 2px solid var(--ng-accent);
+  outline-offset: 2px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ng-tint);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ng-border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ng-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ng-seasonal-atmosphere {
+    display: none !important;
+  }
+}
+
+@keyframes ngSplashLogoIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ngSplashTextIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ngSplashProgress {
+  from {
+    transform: scaleX(0.08);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes ngSeasonalFall {
+  0% {
+    transform: translate3d(0, -24px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--ng-drift, 14px), 50vh, 0) rotate(140deg);
+  }
+  100% {
+    transform: translate3d(calc(var(--ng-drift, 14px) * -0.4), 106vh, 0) rotate(280deg);
+  }
+}
+
+@keyframes ngLightTwinkle {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes ngSnowmanSway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2.2deg);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) rotate(2.2deg);
+  }
+}
+
+@keyframes ngSnowmanWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+}
+
+@keyframes ngOrnamentSwing {
+  0%, 100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes ngFloatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes ngSunSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ng-seasonal-particle {
+  animation-name: ngSeasonalFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.ng-light-twinkle {
+  animation: ngLightTwinkle 2.4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.ng-snowman-sway {
+  animation: ngSnowmanSway 3.8s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.ng-snowman-wave {
+  animation: ngSnowmanWave 2.2s ease-in-out infinite;
+  transform-origin: 72px 72px;
+}
+
+.ng-ornament-swing {
+  animation: ngOrnamentSwing 4.2s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.ng-float-gentle {
+  animation: ngFloatGentle 3.4s ease-in-out infinite;
+}
+
+.ng-sun-spin {
+  animation: ngSunSpin 22s linear infinite;
+  transform-origin: center;
+}
+
+.ng-splash-logo {
+  animation: ngSplashLogoIn 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ng-splash-text {
+  animation: ngSplashTextIn 540ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+}
+
+.ng-splash-progress {
+  transform-origin: left center;
+  animation: ngSplashProgress 1450ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes ngFireworkBurst {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.75) rotate(0deg);
+  }
+  45% {
+    opacity: 0.72;
+    transform: scale(1.1) rotate(12deg);
+  }
+  75% {
+    opacity: 0.45;
+    transform: scale(0.95) rotate(20deg);
+  }
+}
+
+.ng-firework-burst {
+  animation: ngFireworkBurst 3.2s ease-in-out infinite;
+}
+
+@keyframes ngBuntingSway {
+  0%, 100% {
+    transform: rotate(-1.8deg);
+  }
+  50% {
+    transform: rotate(1.8deg);
+  }
+}
+
+.ng-bunting-sway {
+  animation: ngBuntingSway 3.6s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes ngBalloonFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0) rotate(1.5deg);
+  }
+}
+
+.ng-balloon-float {
+  animation: ngBalloonFloat 3.8s ease-in-out infinite;
+}
+
+/* ==================== PRINT STYLES FOR INVOICES, POS TICKETS & BARCODES ==================== */
+@media print {
+  body.ng-printing > *:not(.ng-print-portal) {
+    display: none !important;
+  }
+
+  body.ng-printing {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.ng-printing .ng-print-portal {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  body.ng-printing .ng-no-print {
+    display: none !important;
+  }
+
+  body.ng-printing .ng-print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 8mm !important;
+  }
+
+  body.ng-printing .ng-print-ticket-80 {
+    box-shadow: none !important;
+    border: none !important;
+    width: 78mm !important;
+    max-width: 78mm !important;
+    margin: 0 auto !important;
+    padding: 3mm !important;
+    font-size: 11px !important;
+  }
+}
+
